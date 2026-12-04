@@ -1,9 +1,8 @@
-export default function Salut(props){
-    const props={
-        name: props.name,
-        prenom: props.prenom
-    }
+export default function Salut({ prenom, nom, ville }) {
+
     return (
-        <p>Bonjour {props.name} {props.prenom} . Bienvenu au reactcamp!</p>
-    );
+        ville
+        ? <p>Bonjour {nom} {prenom} de {ville}. Bienvenu au reactcamp!</p>
+        : <p>Bonjour {nom} {prenom}. Bienvenu au reactcamp!</p>
+    )
 }
