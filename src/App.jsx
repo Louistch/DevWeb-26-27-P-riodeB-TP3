@@ -12,14 +12,10 @@ export default function App({}) {
                 <Salut prenom={"John"} nom={"Doe"} />
                 <Salut prenom={"Jane"} nom={"Doe"} ville={"Paris"} />
             </Carte>
-            <FicheMembre membre={
-                {
-                    nom: "Doe",
-                    age: 30,
-                    ville: "Paris",
-                    email:"john@doe.com"
-                }
-            }/>
+            <Carte>
+                <FicheMembre membre={{prenom: "John", nom: "Doe", age: 30}} />
+            </Carte>
+
         </div>
     )
 }
